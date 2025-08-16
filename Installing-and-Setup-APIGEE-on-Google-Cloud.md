@@ -1,6 +1,7 @@
 creds : 
 user : rashmitulika
 pass : 4QlLxO%?j3Cmx<|
+
 ==================== create VM ====================================
 
 gcloud beta compute instances create win-vm-internal \
